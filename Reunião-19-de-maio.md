@@ -16,7 +16,7 @@ Fazer uma escadinha de contribuições num ambiente com vários FLOSS
 
 # Material adicional
 
-[Palestra sobre motivar em FLOSS](https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fwww.uberconference.com%2Fgetmp3%2FAMIfv97H5H1oIkck28g6uVArvtB40gt4nmFWPiInHkKfpRCGM1r-vLbAI4SWGEfUXvbfOnnuvxoEdqUZsLN9PkO-el9FurUTBrpmCmloyNryreLoDqLR4OH1htRv1cjGlqvMU4WyBh67xZ_j8rbN7JTPcgreBC13fA.mp3%3Fdownload%3D1)
+[Palestra sobre motivar em FLOSS](www.uberconference.com%2Fgetmp3%2FAMIfv97H5H1oIkck28g6uVArvtB40gt4nmFWPiInHkKfpRCGM1r-vLbAI4SWGEfUXvbfOnnuvxoEdqUZsLN9PkO-el9FurUTBrpmCmloyNryreLoDqLR4OH1htRv1cjGlqvMU4WyBh67xZ_j8rbN7JTPcgreBC13fA.mp3%3Fdownload%3D1)
 
 # Demais discussões
 
