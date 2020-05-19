@@ -7,4 +7,4 @@
 26 de maio 2020 - QA session no twitter
 
 # Reuniões
-[19 de maio]()
+[19 de maio](https://github.com/BOSS-BigOpenSourceSister/BigSister/wiki/Reuni%C3%A3o-19-de-maio)
