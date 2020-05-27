@@ -8,15 +8,15 @@ Fazer uma escadinha de contribuições num ambiente com vários FLOSS
 
 # Comunidades
 
-[Preta Lab](https://www.pretalab.com%2Fdados)
+[Preta Lab](https://www.pretalab.com/)
 
-[Coding Rights](https://medium.com%2F%40codingrights)
+[Coding Rights](https://medium.com/)
 
 [Alana](http://alana.org.br)
 
 # Material adicional
 
-[Palestra sobre motivar em FLOSS](http://www.uberconference.com%2Fgetmp3%2FAMIfv97H5H1oIkck28g6uVArvtB40gt4nmFWPiInHkKfpRCGM1r-vLbAI4SWGEfUXvbfOnnuvxoEdqUZsLN9PkO-el9FurUTBrpmCmloyNryreLoDqLR4OH1htRv1cjGlqvMU4WyBh67xZ_j8rbN7JTPcgreBC13fA.mp3%3Fdownload%3D1)
+[Palestra sobre motivar em FLOSS](https://www.uberconference.com/getmp3/AMIfv97H5H1oIkck28g6uVArvtB40gt4nmFWPiInHkKfpRCGM1r-vLbAI4SWGEfUXvbfOnnuvxoEdqUZsLN9PkO-el9FurUTBrpmCmloyNryreLoDqLR4OH1htRv1cjGlqvMU4WyBh67xZ_j8rbN7JTPcgreBC13fA.mp3?download%3D1&sa=D&ust=1590014602861000&usg=AFQjCNFJWKibEInYgc6qJKL4HzEwo4bWpw)
 
 # Demais discussões
 
