@@ -4,23 +4,17 @@
 [Página do desafio](https://www.gnome.org/challenge/)
 
 ## Datas importantes
-26 de maio 2020 - QA session no twitter
-
-April 6, 2020	Competition Launch Week
-
-April 9, 2020	Submission link opens
-
-July 1, 2020	Idea (Phase One) complete
-
-TBD Late July	Winners announced during GUADEC
-
-November 2, 2020	Proof of Concept (Phase Two) complete
-
-December 1, 2020	Proof of Concept winners announced
-
-March 1, 2021	Final Project (Phase Three) complete
-
-April 5, 2021	Final winner announced
+|Data | O que |
+|---|---|
+| 26 de maio 2020 | QA session no twitter |
+| April 6, 2020 |	Competition Launch Week |
+| April 9, 2020 |	Submission link opens |
+| July 1, 2020 |	Idea (Phase One) complete |
+| TBD Late July |	Winners announced during GUADEC |
+| November 2, 2020 |	Proof of Concept (Phase Two) complete |
+| December 1, 2020 |	Proof of Concept winners announced |
+| March 1, 2021 |	Final Project (Phase Three) complete |
+| April 5, 2021 |	Final winner announced |
 
 ## Reuniões
 [19 de maio](https://github.com/BOSS-BigOpenSourceSister/BigSister/wiki/Reuni%C3%A3o-19-de-maio)
