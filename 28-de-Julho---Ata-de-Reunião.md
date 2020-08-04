@@ -1,18 +1,23 @@
 # Semana 1 (10/08):
 
 **Segunda (19h):**
+
+- Só o nosso BOSS e com todas as pessoas
 - História do programa - 10 minutos;
 - Dinâmica - 1h30 minutos;
 - Apresentação do Roadmap - 10/15 minutos.
 
 **Quarta (19h):**
 
+- Junta todos os BOSS
 - Quem vai ser responsável pelo que;
 - Introdução a Software Livre - Clarissa de Bruna;
 - Apresentação da Bruna e Clarissa na Campus;
 - Fabíola Tipo de contribuidores em Open Source.
 
 **Quinta (19h):**
+
+- BOSS que quiser
 - Instalação do linux, mas só pra quem quiser (Marina)
 
 **Sexta (cada uma se organiza no horário que podem):**
