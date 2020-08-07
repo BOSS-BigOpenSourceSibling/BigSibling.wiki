@@ -3,9 +3,9 @@
 **Segunda (19h):**
 
 - Só o nosso BOSS e com todas as pessoas
-- História do programa - 10 minutos;
+- História do programa - 10 minutos; (Clarissa, ou Carla)
 - Dinâmica - 1h30 minutos; (Débora)
-- Apresentação do Roadmap - 10/15 minutos.
+- Apresentação do Roadmap - 10/15 minutos. (Bruna M.)
 
 **Quarta (19h):**
 
