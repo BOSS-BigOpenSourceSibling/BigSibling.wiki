@@ -4,7 +4,7 @@
 
 - Só o nosso BOSS e com todas as pessoas
 - História do programa - 10 minutos;
-- Dinâmica - 1h30 minutos;
+- Dinâmica - 1h30 minutos; (Débora)
 - Apresentação do Roadmap - 10/15 minutos.
 
 **Quarta (19h):**
