@@ -19,3 +19,4 @@
 ## Reuniões
 * [19 de maio](https://github.com/BOSS-BigOpenSourceSister/BigSister/wiki/Reuni%C3%A3o-19-de-maio)
 * [28 de julho](https://github.com/BOSS-BigOpenSourceSister/BigSister/wiki/28-de-Julho---Ata-de-Reuni%C3%A3o)
+* [04 de Agosto](https://github.com/BOSS-BigOpenSourceSister/BigSister/wiki/04-de-Agosto)
