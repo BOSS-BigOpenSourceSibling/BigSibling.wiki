@@ -22,3 +22,4 @@
 * [04 de Agosto](https://github.com/BOSS-BigOpenSourceSister/BigSister/wiki/04-de-Agosto)
 * [18 de Agosto](https://github.com/BOSS-BigOpenSourceSister/BigSister/wiki/18-de-Agosto)
 * [25 de agosto](https://github.com/BOSS-BigOpenSourceSister/BigSister/wiki/25-de-agosto)
+* [01º de setembro](https://github.com/BOSS-BigOpenSourceSister/BigSister/wiki/01%C2%BA-de-Setembro)
