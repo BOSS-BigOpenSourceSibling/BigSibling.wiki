@@ -16,6 +16,7 @@
   - Issue template de ata de reunião
   - Guia de boas práticas da mentora
   - Guia de mentoria (1 mes apresentação/comunidade, 1 mês de mão na massa, 1 mês de contribuição)
+  - Template de PR de roteiro de entrevista
 
 - lembrar de colocar o material da semana no github
 
