@@ -5,7 +5,7 @@
 
 - Talk like a boss da semana
   - [Documentação técnica](https://github.com/BOSS-BigOpenSourceSister/BigSister/issues/49)
-  - Definir dupla entrevistadora
+  - Definir dupla entrevistadora (híbrido)
   - Entrevista de maratona dia 10
 
 - o que fazer com os feriados da segunda
