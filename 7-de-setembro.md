@@ -6,6 +6,7 @@
 - Talk like a boss da semana
   - [Documentação técnica](https://github.com/BOSS-BigOpenSourceSister/BigSister/issues/49)
   - Definir dupla entrevistadora
+  - Entrevista de maratona dia 10
 
 - o que fazer com os feriados da segunda
   - Apresenta na terça no mesmo horário.
